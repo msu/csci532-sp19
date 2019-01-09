@@ -9,6 +9,19 @@ By the end of this course, a student will:
 
 - TODO- add outcomes
 
+## Expectations
+
+If you are enrolled in this course, I expect that you know (or are willing to learn quickly) the following:
+
+* Program in your language of choice.
+* Cloning a git repository.
+* LaTex.
+* Proof by induction (both weak and strong form).
+* Solving recurrence relations.
+* Discrete probability.
+* Basic algorithms, including DFS, BFS, Dijkstra's SP, and binary search.
+* Asymptotic notation.
+
 ## When and Where?
 
 When? T,H 8:00 - 8:50
@@ -16,13 +29,15 @@ Where? Wilson 1138
 
 ## How do I contact you?
 
-e-mail:
+electronic:
 The preferred method to ask questions relating to this class is a public post on
 the course discussion board on D2L.
 If you would prefer to ask the question privately, 
 please use the D2L email system.
 
-in person: My office hours are TODO
+in person: My office hours are TBA.
+
+phone: x4804
 
 ## What is in this repository?
 
@@ -51,7 +66,7 @@ Your grade for this class will be determined by:
 
 - 25% Homework
 - 10% Algorithm Presentation
-- 5% Oral Exam
+- 5% Oral Proof
 - 25% Midterm
 - 25% Final
 - 10% Best of Midterm and Final
@@ -59,25 +74,55 @@ Your grade for this class will be determined by:
 A grade above an 85% will earn at least an A-, above a 70% will earn at least a 
 B-, above 50% will earn at least D-.
 
-### Policy on Class Attendance
+**NOTE:** Do not ask for me to inflate your grade, unless I have made an error in grading.
+Asking an instructor to inflate grades is unethical and unprofessional.
 
-Class attendance and participation is required.  Attendance will be randomly
-taken throughout the semester.
-
-### Policy on Homework 
+### Homework 
 
 All assignments must be submitted by 23:59 on the due date. Late
 assignments will not be accepted.
 
-Throughout this semester, we will have 12 homework assignments.  The best 10 grades
-will count towards the homework grade.
-
 For descriptive assignments and reports, the submission should be typeset
-(preferably in LaTex), and
-submitted as a PDF both in D2L and Gradescope. Each problem should be started on a fresh page.
+(in LaTex), and
+submitted as a PDF both to D2L. Each problem should be started on a fresh page.
+All submissions must be __individually__ written, unless oterwise specified.  Please
+read the plagiarism policy below carefully.
 
 For code assignments,
-well organized source code with clear comments should be submitted.
+well organized source code with clear comments should be submitted. In this 
+case, a separate dropbox folder will be created.
+
+Note: Not every question will be graded:
+some may be chosen to be graded for completeness, others for correctness, and
+others not at all.
+
+### Exams
+
+The Midterm will consist of five questions, of which at least $50\%$ will come directly
+from homework questions.  The Final will consist of eight questions, of which at least
+$25\%$ will come directly from homework questions.
+
+### Algorithm Presentation
+
+In groups of up to three people, you will choose an
+algorithm and present it to the class.  The presentation will be 20-30 minutes
+long.  In these presentations, you must present: the problem being solved and
+the algorithm that solves it.  In addition, you must present either a runtime or
+space complexity analysis, or a proof of correctness.  The presentation should
+conclude with a brief literature review of what related advancements have been
+made since the publication of the algorithm.  A paper, and related assignments,
+will contribute toward the grade for this presentation.
+
+### Oral Proof
+
+Throughout the semester, a list of potential oral proof topics will be given.  
+This all-or-nothing $5\%$ part of your grade will be
+based on whether or not the student has mastered the topic of his/her choosing.
+If a failed attempt is made at the oral proof, feedback will be provided and a
+re-test can be scheduled after at least one week's time.  It is the responsibility 
+of the student to schedule a time with the instructor for this exam.  Be sure to 
+schedule early.  Be prepared to explain the proof, as it is presented in the book,
+as well as to answer questions related to the proof.
 
 ## Policy on Collaboration
 Collaboration is encouraged on all aspects of the class, except where explicitly 
@@ -87,7 +132,8 @@ forbidden. Note:
 anything turned in.  
 - Homework may be solved collaboratively except as explicitly forbidden, 
 but solutions must be written up **independently**. 
-This is best done by writing your solutions when not in a group setting.
+This is best done by writing your solutions when not in a group setting, 
+and preferably without notes from group meetings.
 Groups should be small 
 enough that each member plays a significant role.
 
@@ -128,8 +174,8 @@ Conduct.  This includes the following academic expectations:
 
 Except for note taking and group work requiring a computer, please keep electronic devices off during
 class, as they can be distractions to other students. Disruptions to the class will
-result in being asked to leave the lecture, and one half-point will be deducted
-from the attendance grade.
+result in being asked to leave the lecture, and 1% will be deducted
+from your course grade.
 
 ## MSU Drug and Alcohol Policies
 
@@ -155,11 +201,11 @@ hear or smell you.
 
 ## Withdrawing
 
-After 20 October 2018, I will only support requests to withdraw from this course
-with a ``W" grade if extraordinary personal circumstances exist.
+After the add/drop deadline, I will only support requests to withdraw from this course
+with a ``W" grade if you meet with me during office hours.
 If you are considering withdrawing from this class, discussing this with me as 
 early as possible is advised.  Since this class involves a project, the 
-decision to withdraw must be discussed with me, and with your group.
+decision to withdraw must also be discussed with your group.
 
 ## Special Needs Information
 
@@ -183,21 +229,90 @@ Student Services within the first two weeks of class.
 
 ### Main References
 
-- TODO 
+The main text for this course is:
+
+[Algorithm Design](https://www.pearson.com/us/higher-education/program/Kleinberg-Algorithm-Design/PGM319216.html) by Kleinberg and Tardos. Pearson, 2006.
+
+Another great reference for algorithms is: 
+ 
+[Introduction to Algorithms](https://www.pearson.com/us/higher-education/program/Kleinberg-Algorithm-Design/PGM319216.html) by Cormen, Leiserson, Rivest, and Stein. MIT, 2009.
+
+Related courses:
+- [Algorithms, Erin Chambers, SLU](http://cs.slu.edu/~chambers/fall17/algorithms/schedule/)
+- [Algorithms, Jeff Erickson, UIUC](https://courses.engr.illinois.edu/cs473/sp2017/) and [his book](http://jeffe.cs.illinois.edu/teaching/algorithms/)
+- [Graduate Algorithms, Vigoda, Georgia Tech](https://8803ga.wordpress.com/)
 
 
 ## Schedule
 
-### Week 1 (TODO: dates)
-- Topics: TODO 
-- Reading: TODO 
-- Online Quiz: TODO 
+### Week 1 (10 January)
+- Topics: Asypmtotics, Pseudocode, and Proof of Termination
+- Reading: Chapters 1-2
+
+### Week 2 (15,17 January)
+- Topics: Loop Invariants & Graphs
+- Reading: Ch. 3
+
+## Week 3 (22,24 January)
+- Topics: Greedy Algorithms
+- Reading: Ch. 4
+
+## Week 4 (29,31 January)  
+- Topics: Divide and Conquer (and Recurrence Relations)
+- Reading: Ch. 5
+
+## Week 5 (5,7 February)
+- Topics: More D&C, including FFT
+- Reading: TBA
+
+## Week 6 (12,14 February)
+- Topics: Dynamic Programming
+- Reading: Ch. 6
+
+## Week 7 (19,21 February)
+- Topics: DP II
+- Reading: TBA
+
+## Week 8 (26,28 February)
+- Topics: TBA & Midterm 
+- Reading: TBA
+
+## Week 9 (5,7 March)
+- Topics: Network Flow, Max-flow
+- Reading: Ch. 7
+
+## Week 10 (12,14 March)
+- Topics: Approximation Algorithms
+- Reading: Ch. 11
+
+## Week 11 (19,21 March) 
+Spring Break!  Enjoy!
+
+## Week 12 (26,28 March)
+- Topics: Linear Programming
+- Reading: TBA
+
+## Week 13 (2,4 April)
+- Topics: Randomized Algorithms
+- Reading: Ch. 13
+
+## Week 14 (9,11 April)
+- Topics: More Randomized Algorithms
+- Reading: TBA
+
+## Week 15 (16,18 April)
+- Topics: Algorithm Presentations
+- Reading: none
+
+## Week 16 (23,25 April)
+- Topics: Advanced Topic
+- Reading: TBA 
 
 ### Finals Week
-- TODO: give finals information
+- April 30, 12:00 - 13:50 (Note: please verify.)
 
 --- 
 
 This syllabus was created, using wording from previous courses that I have
-taught, as well as David Millman's Spring 2018 Graphics course.  Thanks, Dr.
-Millman!
+taught, as well as templates from MSU CFE and COE, as well as
+David Millman's Spring 2018 Graphics course.
