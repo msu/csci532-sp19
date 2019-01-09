@@ -1,4 +1,4 @@
-# TODO-Number: TODO-Name, TODO-semester #
+# CSCI-532: Algorithms (Graduate), Spring 2019 #
 
 This repository is for class materials for TODO-courseinfo, taught by Prof. Fasy.
 
@@ -11,31 +11,25 @@ By the end of this course, a student will:
 
 ## When and Where?
 
-When? MWF 16:10 - 17:00  
-Where? Reid 105 
+When? T,H 8:00 - 8:50
+Where? Wilson 1138
 
 ## How do I contact you?
 
 The preferred method to ask questions relating to this class is a public post on
-Piazza.  Please use [this link](piazza.com/montana/fall2018/csci246) to sign up
-for the course in Piazza.
+the course discussion board on D2L.
 
-* [Link to Piazza course page](piazza.com/montana/fall2018/csci246/home) - use this link once you are signed up for the class.
-* You can direct message Prof. Fasy and the TAs in Piazza, but if you would prefer to email Prof. Fasy, please
-use: brittany.fasy@montana.edu.  
+If it is a private question, please use the D2L email system.
 
-Office hours: 
+Office hours:
 
-* Prof. Fasy: M,W 17:10 - 18:30, and by appointment.
-* Sam Micka: T,Th 13:10-14:00
-* Rostik Mertz: M 8:00 - 9:00.
-* Kirby Overman: W,F 15:10 - 16:00.
+* Prof. Fasy: TBA
 
 ## What is in this repository?
 
 The folders in this repository contain all materials for this class.
 
-- lec_notes: Copies of lecture notes and board photos.
+- lec_notes: Copies of lecture notes and/or board photos.
 - hw: homework assignments, as well as a LaTex template for your submissions. 
 
 The schedule is at the bottom of this Markdown file.  If you want to learn more
@@ -48,28 +42,23 @@ I suggest creating a fork, so that you can use your fork to maintain your own
 materials for this class.  See the resources section below for forking directions.
 
 To clone this repo:
+``
+$ git clone https://bitbucket.org/msu-cs/csci532-sp19.git
 ```
-$ git clone https://bitbucket.org/msu-cs/csci-246-fall2018.git
-```
-
-## Other Course Tools 
-
-- Group discussions, questions, and announcements will be through [Piazza](piazza.com/montana/fall2018/csci246/home).
-- Homework will be graded on Gradescope TODO
  
 
 ## Grading
 Your grade for this class will be determined by:
 
-- 5% Attendance 
-- 30% Homework
-- 10% Online Quizzes 
-- 20% Midterm I
-- 20% Midterm II
-- 15% Final 
+- 25% Homework
+- 10% Algorithm Presentation
+- 5% Oral Exam
+- 25% Midterm
+- 25% Final
+- 10% Best of Midterm and Final
 
-A grade above an 90 will earn at least an A-, above a 80 will earn at least a 
-B-, above 70 will earn at leat a C-, and above 60 will earn at least D-.
+A grade above an 85% will earn at least an A-, above a 70% will earn at least a 
+B-, above 50% will earn at least D-.
 
 ### Policy on Class Attendance
 
