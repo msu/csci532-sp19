@@ -56,7 +56,7 @@ I suggest creating a fork, so that you can use your fork to maintain your own
 materials for this class.  See the resources section below for forking directions.
 
 To clone this repo:
-``
+```
 $ git clone https://bitbucket.org/msu-cs/csci532-sp19.git
 ```
  
