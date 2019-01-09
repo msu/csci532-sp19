@@ -16,14 +16,13 @@ Where? Wilson 1138
 
 ## How do I contact you?
 
+e-mail:
 The preferred method to ask questions relating to this class is a public post on
 the course discussion board on D2L.
+If you would prefer to ask the question privately, 
+please use the D2L email system.
 
-If it is a private question, please use the D2L email system.
-
-Office hours:
-
-* Prof. Fasy: TBA
+in person: My office hours are TODO
 
 ## What is in this repository?
 
