@@ -11,25 +11,17 @@ By the end of this course, a student will:
 
 ## When and Where?
 
-When? MWF 16:10 - 17:00  
-Where? Reid 105 
+When? TODO
+Where? TODO
 
 ## How do I contact you?
 
+e-mail:
 The preferred method to ask questions relating to this class is a public post on
-Piazza.  Please use [this link](piazza.com/montana/fall2018/csci246) to sign up
-for the course in Piazza.
+the course discussion board in D2L. If you would prefer to ask the question privately, 
+please use the D2L email system.
 
-* [Link to Piazza course page](piazza.com/montana/fall2018/csci246/home) - use this link once you are signed up for the class.
-* You can direct message Prof. Fasy and the TAs in Piazza, but if you would prefer to email Prof. Fasy, please
-use: brittany.fasy@montana.edu.  
-
-Office hours: 
-
-* Prof. Fasy: M,W 17:10 - 18:30, and by appointment.
-* Sam Micka: T,Th 13:10-14:00
-* Rostik Mertz: M 8:00 - 9:00.
-* Kirby Overman: W,F 15:10 - 16:00.
+in person: My office hours are TODO
 
 ## What is in this repository?
 
