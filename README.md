@@ -2,19 +2,27 @@
 
 This repository is for class materials for TODO-courseinfo, taught by Prof. Fasy.
 
-Course Catalog Description: TODO.
+Course Catalog Description: In this course, we explore the field of algorithms.
+In particular, we will cover
+ concrete time and space complexity; combinatorial algorithms; greedy
+ algorithms; dynamic programming; probabilistic and randomized algorithms;
+ branch-and-bound algorithms.
+
 
 ## Course Outcomes and Objectives
-By the end of this course, a student will:
+By the end of this course, a student will be able:
 
-- TODO- add outcomes
+* to understand graduate level algorithms and data structures, including graph
+    and network flow algorithms, techniques such as dynamic programming and
+    greedy methods, and randomized and approximation algorithms.
+* to understand and discuss recent papers on algorithms.
 
 ## Expectations
 
 If you are enrolled in this course, I expect that you know (or are willing to learn quickly) the following:
 
 * Program in your language of choice.
-* Cloning a git repository.
+* Cloning a git repository. (at least well enough to access the course information)
 * LaTex.
 * Proof by induction (both weak and strong form).
 * Solving recurrence relations.
@@ -25,6 +33,7 @@ If you are enrolled in this course, I expect that you know (or are willing to le
 ## When and Where?
 
 When? T,H 8:00 - 8:50
+
 Where? Wilson 1138
 
 ## How do I contact you?
@@ -116,7 +125,7 @@ will contribute toward the grade for this presentation.
 ### Oral Proof
 
 Throughout the semester, a list of potential oral proof topics will be given.  
-This all-or-nothing $5\%$ part of your grade will be
+This all-or-nothing 5% part of your grade will be
 based on whether or not the student has mastered the topic of his/her choosing.
 If a failed attempt is made at the oral proof, feedback will be provided and a
 re-test can be scheduled after at least one week's time.  It is the responsibility 
@@ -230,14 +239,13 @@ Student Services within the first two weeks of class.
 ### Main References
 
 The main text for this course is:
-
 [Algorithm Design](https://www.pearson.com/us/higher-education/program/Kleinberg-Algorithm-Design/PGM319216.html) by Kleinberg and Tardos. Pearson, 2006.
 
 Another great reference for algorithms is: 
- 
-[Introduction to Algorithms](https://www.pearson.com/us/higher-education/program/Kleinberg-Algorithm-Design/PGM319216.html) by Cormen, Leiserson, Rivest, and Stein. MIT, 2009.
+ [Introduction to Algorithms](https://www.pearson.com/us/higher-education/program/Kleinberg-Algorithm-Design/PGM319216.html) by Cormen, Leiserson, Rivest, and Stein. MIT, 2009.
 
 Related courses:
+
 - [Algorithms, Erin Chambers, SLU](http://cs.slu.edu/~chambers/fall17/algorithms/schedule/)
 - [Algorithms, Jeff Erickson, UIUC](https://courses.engr.illinois.edu/cs473/sp2017/) and [his book](http://jeffe.cs.illinois.edu/teaching/algorithms/)
 - [Graduate Algorithms, Vigoda, Georgia Tech](https://8803ga.wordpress.com/)
@@ -246,70 +254,70 @@ Related courses:
 ## Schedule
 
 ### Week 1 (10 January)
-- Topics: Asypmtotics, Pseudocode, and Proof of Termination
+- Topics: Proof of Termination and Pseudocode
 - Reading: Chapters 1-2
 
 ### Week 2 (15,17 January)
 - Topics: Loop Invariants & Graphs
 - Reading: Ch. 3
 
-## Week 3 (22,24 January)
+### Week 3 (22,24 January)
 - Topics: Greedy Algorithms
 - Reading: Ch. 4
 
-## Week 4 (29,31 January)  
+### Week 4 (29,31 January)  
 - Topics: Divide and Conquer (and Recurrence Relations)
 - Reading: Ch. 5
 
-## Week 5 (5,7 February)
+### Week 5 (5,7 February)
 - Topics: More D&C, including FFT
 - Reading: TBA
 
-## Week 6 (12,14 February)
+### Week 6 (12,14 February)
 - Topics: Dynamic Programming
 - Reading: Ch. 6
 
-## Week 7 (19,21 February)
+### Week 7 (19,21 February)
 - Topics: DP II
 - Reading: TBA
 
-## Week 8 (26,28 February)
-- Topics: TBA & Midterm 
+### Week 8 (26,28 February)
+- Topics: TBA (on Tues) & Midterm (on Thurs)
 - Reading: TBA
 
-## Week 9 (5,7 March)
+### Week 9 (5,7 March)
 - Topics: Network Flow, Max-flow
 - Reading: Ch. 7
 
-## Week 10 (12,14 March)
+### Week 10 (12,14 March)
 - Topics: Approximation Algorithms
 - Reading: Ch. 11
 
-## Week 11 (19,21 March) 
-Spring Break!  Enjoy!
+### Week 11 (19,21 March) 
+- Spring Break!  Enjoy!
 
-## Week 12 (26,28 March)
+### Week 12 (26,28 March)
 - Topics: Linear Programming
 - Reading: TBA
 
-## Week 13 (2,4 April)
+### Week 13 (2,4 April)
 - Topics: Randomized Algorithms
 - Reading: Ch. 13
 
-## Week 14 (9,11 April)
+### Week 14 (9,11 April)
 - Topics: More Randomized Algorithms
 - Reading: TBA
 
-## Week 15 (16,18 April)
+### Week 15 (16,18 April)
 - Topics: Algorithm Presentations
 - Reading: none
 
-## Week 16 (23,25 April)
+### Week 16 (23,25 April)
 - Topics: Advanced Topic
-- Reading: TBA 
+- Reading: TBA
 
 ### Finals Week
-- April 30, 12:00 - 13:50 (Note: please verify.)
+- April 30, 12:00 - 13:50 (Note: please verify the time and date for yourself.)
 
 --- 
 
