@@ -29,6 +29,7 @@ If you are enrolled in this course, I expect that you know (or are willing to le
 * Discrete probability.
 * Basic algorithms, including DFS, BFS, Dijkstra's SP, and binary search.
 * Asymptotic notation.
+* Computing distances, including Euclidean (L2) and other Lp distances.
 
 ## When and Where?
 
