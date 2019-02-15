@@ -45,7 +45,7 @@ the course discussion board on D2L.
 If you would prefer to ask the question privately, 
 please use the D2L email system.
 
-in person: My office hours are TBA.
+in person: My office hours are posted on [the CS website](https://www.cs.montana.edu/office-hours.html).
 
 phone: x4804
 
