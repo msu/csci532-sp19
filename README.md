@@ -272,7 +272,7 @@ Related courses:
 
 ### Week 5 (5,7 February)
 - Topics: More D&C, including FFT
-- Reading: TBA
+- Reading: Ch. 5 (again)
 
 ### Week 6 (12,14 February)
 - Topics: Dynamic Programming
@@ -280,7 +280,7 @@ Related courses:
 
 ### Week 7 (19,21 February)
 - Topics: DP II
-- Reading: TBA
+- Reading: [Sariel Har-Peled's notes on Frechet Distance](https://sarielhp.org/book/chapters/frechet.pdf) - Ch. 30, v 0.1
 
 ### Week 8 (26,28 February)
 - Topics: TBA (on Tues) & Midterm (on Thurs)
