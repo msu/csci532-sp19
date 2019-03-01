@@ -6,3 +6,7 @@ will be asking additional questions to test your understanding.  So, be prepared
 to discuss related questions.
 
 * Chapter 1, Solved Exercise 2
+* Chapter 3, Solved Exercise 2
+* Chapter 4, Solved Exercise 1
+* Chapter 4, Solved Exercise 3
+* Chapter 5, Solved Exercise 2
