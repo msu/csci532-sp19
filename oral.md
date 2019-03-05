@@ -10,3 +10,5 @@ to discuss related questions.
 * Chapter 4, Solved Exercise 1
 * Chapter 4, Solved Exercise 3
 * Chapter 5, Solved Exercise 2
+* Chapter 6, Solved Exercise 1
+* Chapter 7, Solved Exercise 2
